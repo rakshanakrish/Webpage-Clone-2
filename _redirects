@@ -1,0 +1,2 @@
+# Cloudflare Workers handles all routing via src/worker.js
+# No redirect rules needed — the Worker intercepts all requests.

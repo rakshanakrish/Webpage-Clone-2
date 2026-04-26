@@ -1,0 +1,7 @@
+name = "editorialmanager-ijieom"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Serve the pre-built static site from dist/ as Worker Assets
+[assets]
+directory = "./dist"
